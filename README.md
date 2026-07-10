@@ -1,4 +1,4 @@
-# 🔵 BrailleKKN
+# BrailleKKN
 
 Platform Pembelajaran Huruf Braille untuk Pembekalan Mahasiswa KKN.
 
@@ -53,14 +53,14 @@ git push
 Vercel otomatis deploy ulang setiap kali push!
 
 ## Fitur
-- ✅ Alfabet Braille A–Z (visual jelas)
-- ✅ Angka Braille 0–9
-- ✅ Simulator Interaktif (klik titik)
-- ✅ Kuis Identifikasi Huruf
-- ✅ Transliterasi Teks ke Braille
-- ✅ Progress Tracker
-- ✅ Panduan KKN
-- ✅ Panduan Mengajarkan Braille
-- ✅ Login/Register (simpan di browser)
-- ✅ Mode High Contrast & Font Besar
-- ✅ Unduh Laporan Progres (.txt)
+- Alfabet Braille A–Z (visual jelas)
+- Angka Braille 0–9
+- Simulator Interaktif (klik titik)
+- Kuis Identifikasi Huruf
+- Transliterasi Teks ke Braille
+- Progress Tracker
+- Panduan KKN
+- Panduan Mengajarkan Braille
+- Login/Register (simpan di browser)
+- Mode High Contrast & Font Besar
+- Unduh Laporan Progres (.txt)
